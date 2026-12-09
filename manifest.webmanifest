@@ -1,7 +1,7 @@
 {
   "id": "/",
   "name": "Inner Code Systems – Mein ICS",
-  "short_name": "ICS",
+  "short_name": "ICS App",
   "description": "Verstehen. Spüren. Handeln.",
   "start_url": "/",
   "scope": "/",
@@ -12,7 +12,14 @@
   "orientation": "portrait",
   "background_color": "#070707",
   "theme_color": "#080808",
-  "icons": [],
+  "icons": [
+    {
+      "src": "/ics-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
   "prefer_related_applications": false,
   "related_applications": []
 }
